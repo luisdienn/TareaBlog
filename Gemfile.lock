@@ -237,7 +237,7 @@ GEM
     rdoc (6.14.1)
       erb
       psych (>= 4.0.0)
-    react_on_rails (14.0.5)
+    react_on_rails (14.2.1)
       addressable
       connection_pool
       execjs (~> 2.5)
@@ -353,7 +353,7 @@ DEPENDENCIES
   propshaft
   puma (>= 5.0)
   rails (~> 8.0.2)
-  react_on_rails (~> 14.0.4)
+  react_on_rails (~> 14.2.1)
   rubocop-rails-omakase
   selenium-webdriver
   shakapacker (~> 8.3)
