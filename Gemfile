@@ -39,7 +39,7 @@ gem "thruster", require: false
 
 
 gem "shakapacker", "~> 8.3"
-gem "react_on_rails", "~> 14.0.4"
+gem "react_on_rails", "~> 16.1.1"
 
 
 
